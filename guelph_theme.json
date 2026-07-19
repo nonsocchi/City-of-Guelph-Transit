@@ -1,0 +1,63 @@
+{
+  "name": "Guelph Transit",
+  "dataColors": [
+    "#00549E",
+    "#2E6DA4",
+    "#5B9BD5",
+    "#8FB8DE",
+    "#B7C9D8",
+    "#6E7B8B",
+    "#2E7D32",
+    "#F9A825",
+    "#C62828"
+  ],
+  "foreground": "#252423",
+  "foregroundNeutralSecondary": "#605E5C",
+  "foregroundNeutralTertiary": "#B3B0AD",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F3F6FA",
+  "backgroundNeutral": "#E1E6EC",
+  "tableAccent": "#00549E",
+  "good": "#2E7D32",
+  "neutral": "#F9A825",
+  "bad": "#C62828",
+  "hyperlink": "#00549E",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 20,
+      "color": "#00549E"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#252423"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 9,
+      "color": "#252423"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#00549E"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E1E6EC" } }, "radius": 4 }],
+        "visualHeaderTooltip": [{ "type": "Default" }],
+        "title": [{ "fontColor": { "solid": { "color": "#252423" } }, "fontSize": 11, "fontFamily": "Segoe UI Semibold" }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
